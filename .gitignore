@@ -1,0 +1,27 @@
+# WhatsApp Data
+whatsapp-bridge/store/
+*.db
+*.sqlite
+*.sqlite3
+whatsapp.log
+claude_desktop_config.json
+
+# Python
+**/__pycache__/
+*.pyc
+.venv
+venv/
+env/
+
+# Go
+whatsapp-bridge/whatsapp-bridge
+whatsapp-bridge/server
+whatsapp-bridge/whatsapp-client
+
+# System
+.DS_Store
+.env
+
+# Editor
+.vscode/
+.idea/
